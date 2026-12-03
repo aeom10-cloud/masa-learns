@@ -1,6 +1,6 @@
-// MASA Learns offline support. Version: 20261126-114340
+// MASA Learns offline support. Version: 20261203-184109
 // Always tries the internet first (so updates arrive), falls back to the saved copy offline.
-const CACHE = 'masa-20261126-114340';
+const CACHE = 'masa-20261203-184109';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
